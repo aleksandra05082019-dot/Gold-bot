@@ -1,2 +1,16 @@
-python-telegram-bot[job-queue]
-httpx
+# ШАГ 2. Файл requirements.txt
+#
+# 1) Зажмите ЭТО сообщение пальцем → «Копировать».
+# 2) Откройте GitHub, ваш проект Gold-bot.
+#    В списке файлов нажмите requirements.txt
+# 3) Нажмите ⋯ (три точки справа) → Edit file
+#    (или поверните телефон и нажмите карандаш ✏️).
+# 4) Сотрите там всё, зажмите пустое поле → «Вставить».
+# 5) Зелёная Commit changes → ещё раз Commit changes.
+# 6) Пришлите скриншот.
+
+python-telegram-bot>=21,<23
+SpeechRecognition>=3.11
+imageio-ffmpeg>=0.5
+audioop-lts; python_version >= "3.13"
+standard-aifc; python_version >= "3.13"
